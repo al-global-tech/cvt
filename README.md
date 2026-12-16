@@ -42,6 +42,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Motion Design Skill](https://github.com/LottieFiles/motion-design-skill) | Timing, easing, choreography and motion principles for agents, grounded in real animation tools. |
 | [true-story-video](https://github.com/EH-bitcoin/true-story-video) | MIT agent skill that turns primary sources into short documentaries, with a playable example and a local FFmpeg reviewer. |
 | [topic-to-video](https://github.com/addsumtech/topic-to-video) | Claude Code and Codex skill that researches a topic and builds a narrated explainer film in code, rendered locally with captions. |
+| [ReelStyles Free](https://github.com/reelstyles/reelstyles-free) | 10 MIT video style kits for Claude Code, Codex and Cursor - the agent animates each film as HyperFrames HTML and renders the MP4 locally. |
 | [OpenClips](https://github.com/openclips/skills) | MIT MCP server and skills for Claude Code, Codex and Cursor to direct brand-consistent video ads and reels, with free local planning and rendering. |
 
 ## Editing and Production Agents
