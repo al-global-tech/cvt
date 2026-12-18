@@ -1,8 +1,8 @@
 # 🎬 Awesome Coding Agent Video Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-44-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-46-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
-AI coding agent video tools: 44 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
+AI coding agent video tools: 46 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
 
 ## Why This List - AI Video Agent Skills and Tools
 
@@ -47,6 +47,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Magic Hour Skills](https://github.com/magichourhq/skills) | Official MIT-licensed agent skills and MCP workflows for Claude Code, Codex and Cursor to generate and edit AI video, image and audio assets via Magic Hour. |
 | [reanimate](https://github.com/NiazMorshed2007/reanimate) | Free MIT Claude Code skill that reverse-engineers any web animation frame by frame, rebuilds it in your code and checks the copy until the motion matches |
 | [pixelfx](https://github.com/patch-gg/pixelfx) | 244 code-based pixel art effects plus a free MIT Claude Code skill that drafts, renders and refines new effects and exports sprite sheets |
+| [Cinetic](https://github.com/Leonxlnx/cinetic) | Free MIT motion design skill that turns a brief into a launch film with editable code, rendered locally. |
 
 ## Editing and Production Agents
 
@@ -73,6 +74,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Open VFX Studio](https://github.com/OpenVFXStudio/Open-VFX-Studio) | Free open-source video editor where Claude Code, Codex or Gemini edits your timeline through MCP, with open models running on your own GPU. |
 | [OpenVideoHarness](https://github.com/ZLHad/OpenVideoHarness) | Open-source workflow where Claude Code or Codex writes code and renders the film, and you direct every step in a visual Studio. |
 | [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Free open-source MIT video editor that Claude Code and any MCP client drive to cut silence, edit by transcript, add captions and export to pro editors, all local. | |
+| [Clueso](https://clueso.io) | AI video editor with an MCP server so Claude, ChatGPT and Cursor edit videos by chatting, free plan with 10 export minutes a month. |
 
 ## Motion, Effects and Export
 
