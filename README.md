@@ -1,17 +1,17 @@
 # 🎬 Awesome Coding Agent Video Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-49-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-51-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
-AI coding agent video tools: 49 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
+AI coding agent video tools: 51 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
 
 ## Why This List - AI Video Agent Skills and Tools
 
-Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 49 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
+Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 51 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
-- [Video Render Engines](#video-render-engines) (5)
-- [Agent Video Skills](#agent-video-skills) (19)
+- [Video Render Engines](#video-render-engines) (6)
+- [Agent Video Skills](#agent-video-skills) (20)
 - [Editing and Production Agents](#editing-and-production-agents) (22)
 - [Motion, Effects and Export](#motion-effects-and-export) (3)
 - [Related Lists](#related-lists)
@@ -27,6 +27,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Motion Canvas](https://github.com/motion-canvas/motion-canvas) | Animated explainers and diagrams, written as code. |
 | [Manim](https://github.com/ManimCommunity/manim) | Community-maintained Python framework for mathematical animations. |
 | [raea](https://github.com/shinyobjectz/raea) | Render Anything Engine: videos, motion graphics, 3D and charts from the same scene graph. |
+| [givemotion](https://github.com/givemotion/givemotion) | Free MIT video engine that lets Claude Code, Codex and Cursor make motion graphics in 12 styles and render them to MP4 |
 
 ## Agent Video Skills
 
@@ -50,7 +51,8 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Cinetic](https://github.com/Leonxlnx/cinetic) | Free MIT motion design skill that turns a brief into a launch film with editable code, rendered locally. |
 | [Super Video Agent](https://github.com/ww-w-ai/super-video-agent) | Free source-available Claude Code skill that draws narrated videos in code - YouTube Shorts, explainers and 3D films - with local voice models and edits that re-render only the changed scene |
 | [code-video](https://github.com/Changroro/code-video) | Free MIT agent skill that researches a topic and renders a hand-drawn or 8-bit promo video as an MP4 drawn entirely in code, with sourced numbers and 40-plus 2D and 3D styles |
-| [unparalleled-motion-design](https://github.com/Phantom-Con-Artist/unparalleled-motion-design) | Free MIT skill that makes coding agents direct motion-graphics video - brand kits, 2D and 3D blends, joins, captions and audio, built in code with Remotion. |
+| [unparalleled-motion-design](https://github.com/Phantom-Con-Artist/unparalleled-motion-design) | Free MIT skill that makes coding agents direct motion-graphics video - brand kits, 2D and 3D blends, joins, captions and audio, built in code with Remotion. | 
+| [BB-Video](https://github.com/BubbleBrainBB/BB-Video) | Free MIT agent skill that makes narrated videos in pure code in 47 styles, whiteboard, manga, animated maps and more, 16:9 and 9:16 |
 
 ## Editing and Production Agents
 
