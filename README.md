@@ -10,13 +10,13 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 
 ## Contents
 
-- Video Render Engines
-- Agent Video Skills
-- Editing and Production Agents
-- Motion, Effects and Export
-- Related Lists
-- Contributing
-- License
+- [Video Render Engines](#video-render-engines) (5)
+- [Agent Video Skills](#agent-video-skills) (19)
+- [Editing and Production Agents](#editing-and-production-agents) (22)
+- [Motion, Effects and Export](#motion-effects-and-export) (3)
+- [Related Lists](#related-lists)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Video Render Engines
 
@@ -76,7 +76,7 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [Hera](https://docs.hera.video/mcp-server) | Motion graphics canvas with an MCP server so Claude Code, Codex and Cursor can make launch videos, ads and social posts. |
 | [Open VFX Studio](https://github.com/OpenVFXStudio/Open-VFX-Studio) | Free open-source video editor where Claude Code, Codex or Gemini edits your timeline through MCP, with open models running on your own GPU. |
 | [OpenVideoHarness](https://github.com/ZLHad/OpenVideoHarness) | Open-source workflow where Claude Code or Codex writes code and renders the film, and you direct every step in a visual Studio. |
-| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Free open-source MIT video editor that Claude Code and any MCP client drive to cut silence, edit by transcript, add captions and export to pro editors, all local. | |
+| [MakeMyClip Editor](https://github.com/MakeMyClip/editor) | Free open-source MIT video editor that Claude Code and any MCP client drive to cut silence, edit by transcript, add captions and export to pro editors, all local. |
 | [Clueso](https://clueso.io) | AI video editor with an MCP server so Claude, ChatGPT and Cursor edit videos by chatting, free plan with 10 export minutes a month. |
 
 ## Motion, Effects and Export
