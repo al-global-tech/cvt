@@ -1,17 +1,17 @@
 # 🎬 Awesome Coding Agent Video Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-52-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-54-blue.svg)](https://github.com/amardeeplakshkar/awesome-coding-agent-video-tools)
 
-AI coding agent video tools: 52 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
+AI coding agent video tools: 54 curated tools and AI video agent skills - render engines, video skills and editing agents that let Claude Code, Codex and Cursor make and edit videos. For developers and creators who want an agent to produce real video; every entry is verified before listing.
 
 ## Why This List - AI Video Agent Skills and Tools
 
-Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 52 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
+Coding agents can now write, render and edit video: HTML or React becomes an MP4, a topic becomes a narrated explainer, and a long recording becomes short clips. This list keeps it simple: 54 AI video agent skills and tools that help Claude Code, Codex, Cursor and other coding agents make real videos, from video-as-code render engines to editing agents and caption tools. It focuses on agent-made video, not text-to-video models. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
 - [Video Render Engines](#video-render-engines) (6)
-- [Agent Video Skills](#agent-video-skills) (21)
+- [Agent Video Skills](#agent-video-skills) (23)
 - [Editing and Production Agents](#editing-and-production-agents) (22)
 - [Motion, Effects and Export](#motion-effects-and-export) (3)
 - [Related Lists](#related-lists)
@@ -53,7 +53,9 @@ Coding agents can now write, render and edit video: HTML or React becomes an MP4
 | [code-video](https://github.com/Changroro/code-video) | Free MIT agent skill that researches a topic and renders a hand-drawn or 8-bit promo video as an MP4 drawn entirely in code, with sourced numbers and 40-plus 2D and 3D styles |
 | [unparalleled-motion-design](https://github.com/Phantom-Con-Artist/unparalleled-motion-design) | Free MIT skill that makes coding agents direct motion-graphics video - brand kits, 2D and 3D blends, joins, captions and audio, built in code with Remotion. | 
 | [BB-Video](https://github.com/BubbleBrainBB/BB-Video) | Free MIT agent skill that makes narrated videos in pure code in 47 styles, whiteboard, manga, animated maps and more, 16:9 and 9:16 |
-| [Remotion Marketing Video Skill](https://github.com/xsourabhsharma/remotion-marketing-video-skill) | Free MIT skill that turns a brief, a clip or a Remotion project into a marketing video, with titles, recuts and frame-level review |
+| [Remotion Marketing Video Skill](https://github.com/xsourabhsharma/remotion-marketing-video-skill) | Free MIT skill that turns a brief, a clip or a Remotion project into a marketing video, with titles, recuts and frame-level review | 
+ [brag](https://github.com/latent-spaces/brag) | Free MIT skill that turns a finished project into a short shareable launch video with one command | 
+  [explainer-video](https://github.com/doorlessai/explainer-video) | Free MIT skill that recreates the visual styles of 100-plus viral YouTube 3D and animation channels like Vox and Kurzgesagt |
 
 ## Editing and Production Agents
 
